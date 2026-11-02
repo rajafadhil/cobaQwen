@@ -1319,6 +1319,19 @@ button {
   color: var(--primary-deeper);
 }
 
+.projects-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.projects-cta .btn {
+  padding: 0.95rem 2.2rem;
+  font-size: 1rem;
+  gap: 0.65rem;
+  border-radius: var(--radius-full);
+}
+
 /* -------------------- 10. PENGALAMAN & PENDIDIKAN (TIMELINE) -------------------- */
 .timeline-tabs {
   display: flex;
