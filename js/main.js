@@ -141,7 +141,7 @@ const PORTFOLIO_DATA = {
     {
       role: "Digital Center of Excellence (CoE) Intern",
       company: "PT Pegadaian",
-      period: "Jan 2026 – Present",
+      period: "Jan 2026 – Dec 2026",
       location: "Jakarta Metropolitan Area, Indonesia",
       image: "./assets/img/experience-placeholder.svg",
       points: [
